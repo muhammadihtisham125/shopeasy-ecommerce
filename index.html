@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <h1>ShopEasy</h1>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search products..." />
+      <button id="cartBtn" class="cart-btn">
+        Cart (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <!-- Category Filters -->
+    <!-- Category Filters -->
+  <div class="filters" id="categoryFilters">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="electronics">Electronics</button>
+    <button class="filter-btn" data-category="fashion">Fashion</button>
+    <button class="filter-btn" data-category="home">Home & Kitchen</button>
+    <button class="filter-btn" data-category="beauty">Beauty</button>
+    <button class="filter-btn" data-category="groceries">Groceries & Sports</button>
+  </div>
+
+
+  <!-- Status Message (Loading / Error) -->
+  <p id="statusMsg" class="status-msg">Loading products...</p>
+
+  <!-- Products Grid -->
+  <main id="productsGrid" class="products-grid"></main>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Your Cart</h2>
+        <button id="closeCartBtn" class="close-btn">×</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="modal-footer">
+        <h3>Total: $<span id="cartTotal">0.00</span></h3>
+        <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
